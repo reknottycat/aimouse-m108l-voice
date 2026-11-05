@@ -22,13 +22,17 @@
 
 | 项目 | 当前范围 |
 | --- | --- |
-| 鼠标 | AiMouse M108L；匹配的 HID 设备 ID 为 `248A:71AC` |
+| 鼠标 | AiMouse M108L；匹配的 HID 设备 ID 为 `248A:71AC`，已验证 BLE 连接 |
 | 电脑 | Apple Silicon Mac；已在 macOS 15.3.1 实测 |
 | 环境 | Python 3.12、Xcode Command Line Tools、本地 MLX 环境 |
 | 模型 | 从魔搭 ModelScope 下载固定版本，逐文件校验 SHA-256 |
 | 验证 | 0.3.2 已完成实机鼠标录音、本地识别及聊天输入框自动填字；原生和 WebKit 专用输入框也做过验证 |
 
 **目前仅支持 macOS，Windows 版暂不提供，后续再考虑。** 其他鼠标、Intel Mac 和 Linux 尚未验证。以上是实际验证范围，不代表所有应用都能自动填字。
+
+## 硬件方案与其他型号
+
+已验证的是本机 M108L 的 **BLE 连接**，不是所有连接模式或同名批次。M108、M191 目前只列为待核实的相关产品，未确认与 M108L 使用相同音频方案，暂不宣称兼容。芯片、PCB 与固件版本的证据和待查项见 [硬件方案与兼容性调查](docs/hardware-compatibility.md)。
 
 ## 安装
 

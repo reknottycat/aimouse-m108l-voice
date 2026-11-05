@@ -22,13 +22,17 @@ This is an unofficial alternative, not a modification of the vendor's model or m
 
 | Component | Current scope |
 | --- | --- |
-| Mouse | AiMouse M108L; matched HID device ID: `248A:71AC` |
+| Mouse | AiMouse M108L; matched HID device ID: `248A:71AC`, validated over BLE |
 | Computer | Apple Silicon Mac; tested on macOS 15.3.1 |
 | Toolchain | Python 3.12, Xcode Command Line Tools, local MLX environment |
 | Model | Pinned ModelScope snapshot with per-file SHA-256 verification |
 | Validation | Version 0.3.2 was tested with real mouse audio, local recognition, and automatic insertion into a chat input; dedicated native and WebKit inputs were also tested |
 
 **macOS only. There is no Windows version; Windows support is deferred.** Other mice, Intel Macs, and Linux have not been validated. These results do not guarantee automatic insertion in every application.
+
+## Hardware and other models
+
+Validation covers the tested M108L unit over **BLE**, not every transport or hardware revision. M108 and M191 are related products worth investigating, not confirmed to use the same audio protocol or supported by this app. See the [hardware and compatibility investigation (Chinese)](docs/hardware-compatibility.md) for evidence and open questions about the chip, PCB, and firmware.
 
 ## Install from source
 
