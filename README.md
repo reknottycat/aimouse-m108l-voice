@@ -106,3 +106,8 @@ open "$HOME/Applications/轻声输入.app"
 源码采用 [GPL-3.0](LICENSE)。复用的 VoiceInk 代码保留原始声明，固定上游提交及修改范围见 [ThirdParty/VoiceInk/UPSTREAM.md](ThirdParty/VoiceInk/UPSTREAM.md)。模型权重与第三方依赖使用各自的许可证，不包含在本仓库中。
 
 感谢 Qwen、MLX / MLX Audio、mlx-community、ModelScope 和 VoiceInk。AiMouse、MicLink Pro 等名称仅用于说明兼容设备与替代对象。
+
+## 验证地图 / Verification map
+
+见 [docs/verification-map.md](docs/verification-map.md)（版本绑定的验证入口、正反例与未核边界）。
+See [docs/verification-map.md](docs/verification-map.md) for the version-bound verification map.
